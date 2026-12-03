@@ -247,17 +247,9 @@ ADR: [`docs/adr/0006-notifications-and-ios-build.md`](docs/adr/0006-notification
 
 ## Документация
 
-| Раздел | Содержание |
-|---|---|
-| [`docs/competitors/`](docs/competitors/) | 5+ приложений, таблица функций, 15+ сгруппированных болей, value proposition |
-| [`docs/uml/`](docs/uml/) | Use Case, Class Diagram, Component/Layers Diagram (Mermaid) |
-| [`docs/adr/`](docs/adr/) | 6 архитектурных решений с альтернативами и последствиями |
-| [`docs/wireframes/`](docs/wireframes/) | ASCII-макеты ключевых экранов |
-| [`docs/demo/one-minute-demo.md`](docs/demo/one-minute-demo.md) | сценарий демонстрации «Гибкой серии» на 1 минуту |
-| [`docs/testing/device-checklist.md`](docs/testing/device-checklist.md) | чек-лист тестирования на реальном Android |
-| [`docs/presentation/defense-outline.md`](docs/presentation/defense-outline.md) | структура защиты 5–7 минут |
-| [`docs/presentation/qa-cheatsheet.md`](docs/presentation/qa-cheatsheet.md) | 30 вопросов руководителя и ответы |
-| [`docs/final-report.md`](docs/final-report.md) | итоговый отчёт по практике: стек, этапы, трудности, решения, тесты и релиз |
+Вся документация собрана в одном файле:
+
+- [`docs/final-report.md`](docs/final-report.md) — итоговый отчёт по практике: стек, архитектура, этапы, ADR, UML, wireframes, анализ конкурентов, демо-сценарий, чек-лист тестирования, план защиты, Q&A, подводные камни, решения, тесты и релиз.
 
 ---
 

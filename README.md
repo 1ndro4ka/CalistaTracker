@@ -257,6 +257,7 @@ ADR: [`docs/adr/0006-notifications-and-ios-build.md`](docs/adr/0006-notification
 | [`docs/testing/device-checklist.md`](docs/testing/device-checklist.md) | чек-лист тестирования на реальном Android |
 | [`docs/presentation/defense-outline.md`](docs/presentation/defense-outline.md) | структура защиты 5–7 минут |
 | [`docs/presentation/qa-cheatsheet.md`](docs/presentation/qa-cheatsheet.md) | 30 вопросов руководителя и ответы |
+| [`docs/final-report.md`](docs/final-report.md) | итоговый отчёт по практике: стек, этапы, трудности, решения, тесты и релиз |
 
 ---
 
